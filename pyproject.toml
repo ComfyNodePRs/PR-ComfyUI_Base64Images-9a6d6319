@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=70.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "comfyui_base64images"
+version = "1.0.0"
+description = "A set of base64 input and output nodes for a custom API using ComfyUI"
+authors = [{name = "Boris Zyrianov", email = "612boris40@gmail.com"}]
+readme = "README.md"
+license = {text = "MIT license"}
+requires-python = ">=3.10"
+classifiers = []
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/Asidert/comfyui_base64images"
+BugTracker = "https://github.com/Asidert/comfyui_base64images/issues"
+
+[tool.comfy]
+PublisherId = "Asidert"
+DisplayName = "ComfyUI_Base64Images"
+Icon = ""
+Tags = []
+Repository = "https://github.com/Asidert/comfyui_base64images"
+
+includes = []
