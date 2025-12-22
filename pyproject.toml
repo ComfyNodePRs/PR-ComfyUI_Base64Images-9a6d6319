@@ -14,14 +14,14 @@ classifiers = []
 dependencies = []
 
 [project.urls]
-Repository = "https://github.com/Asidert/comfyui_base64images"
-BugTracker = "https://github.com/Asidert/comfyui_base64images/issues"
+Repository = "https://github.com/Asidert/ComfyUI_Base64Images"
+BugTracker = "https://github.com/Asidert/ComfyUI_Base64Images/issues"
 
 [tool.comfy]
 PublisherId = "Asidert"
 DisplayName = "ComfyUI_Base64Images"
 Icon = ""
 Tags = []
-Repository = "https://github.com/Asidert/comfyui_base64images"
+Repository = "https://github.com/Asidert/ComfyUI_Base64Images"
 
 includes = []
